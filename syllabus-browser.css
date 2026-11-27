@@ -201,7 +201,7 @@ button {
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(280px, 360px) minmax(680px, 1fr);
+  grid-template-columns: minmax(280px, 320px) minmax(680px, 1fr);
   gap: 18px;
   padding: 18px 28px 34px;
 }
@@ -441,6 +441,7 @@ button {
 
 .reader-content {
   display: grid;
+  min-width: 0;
   gap: 14px;
   max-height: calc(100vh - 218px);
   overflow: auto;
@@ -448,6 +449,7 @@ button {
 }
 
 .topic-section {
+  min-width: 0;
   border: 1px solid var(--line);
   border-left: 5px solid var(--section-color);
   border-radius: 14px;
@@ -538,11 +540,13 @@ button {
 
 .understanding-flow {
   display: grid;
+  min-width: 0;
   gap: 8px;
   padding: 12px;
 }
 
 .understanding-card {
+  min-width: 0;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: #ffffff;
@@ -551,19 +555,22 @@ button {
 
 .understanding-card header {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 6px;
 }
 
-.understanding-card header span {
+.understanding-card .understanding-code {
+  margin-inline-end: .35em;
   color: var(--section-color, var(--brand));
-  font-size: calc(var(--reader-font-size) - 5px);
+  font-size: inherit;
   font-weight: 900;
 }
 
 .understanding-card header strong {
+  flex-shrink: 0;
+  white-space: nowrap;
   border-radius: 999px;
   background: var(--soft);
   color: var(--ink);
@@ -573,6 +580,9 @@ button {
 
 .understanding-card h3 {
   margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
   font-size: var(--reader-font-size);
   line-height: 1.35;
 }
@@ -583,6 +593,8 @@ button {
 
 .understanding-card p {
   margin: 10px 0 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   color: var(--ink);
   font-size: var(--reader-font-size);
   line-height: 1.5;
@@ -607,9 +619,21 @@ button {
   height: auto;
 }
 
-.syllabus-figure.wide,
+.syllabus-figure.wide {
+  width: min(var(--wide-figure-width, 640px), 100%);
+}
+
 .syllabus-figure.wide img {
-  width: min(640px, 100%);
+  width: 100%;
+}
+
+[id="C1.2.12"] {
+  --wide-figure-width: 580px;
+}
+
+[id="C1.3.2"] {
+  /* Scale the SVG's 23-unit labels to the reader font size (520 / 23). */
+  --wide-figure-width: calc(var(--reader-font-size) * 22.6);
 }
 
 .syllabus-figure figcaption {

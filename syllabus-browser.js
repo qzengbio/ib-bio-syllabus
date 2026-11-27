@@ -457,10 +457,9 @@ function renderUnderstandingCard(understanding) {
   return `
     <article class="understanding-card full" id="${escapeHtml(understanding.code)}">
       <header>
-        <span>${escapeHtml(understanding.code)}</span>
+        <h3><span class="understanding-code">${escapeHtml(understanding.code)}</span> ${formatOfficialText(understanding.official.statement)}</h3>
         <strong>${escapeHtml(understanding.teachingLevel)}</strong>
       </header>
-      <h3>${formatOfficialText(understanding.official.statement)}</h3>
       ${understanding.official.guidance ? `<p>${formatOfficialText(understanding.official.guidance)}</p>` : ""}
       ${renderFigures(understanding.figures)}
       ${textBlock("Application of skills", understanding.official.applicationOfSkills)}
