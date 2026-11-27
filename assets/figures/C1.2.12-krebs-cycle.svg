@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 445" role="img" aria-labelledby="title desc">
+  <title id="title">Carbon changes in the Krebs cycle</title>
+  <desc id="desc">Pyruvate supplies acetyl-CoA through the link reaction. A two-carbon acetyl group joins four-carbon oxaloacetate to form six-carbon citrate. The cycle releases two carbon dioxide molecules in separate steps.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#111827"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#111827" stroke-width="1.8">
+    <path d="M242 32 V65" marker-end="url(#arrow)"/>
+    <path d="M242 96 V129" marker-end="url(#arrow)"/>
+    <path d="M242 164 Q246 194 268 201"/>
+    <path d="M154.5 253 A108 108 0 0 1 341.5 253
+             M354.7 290 A108 108 0 0 1 273.3 412
+             M222.7 412 A108 108 0 0 1 141.3 290"/>
+    <path d="M354.3 326 Q352 369 432 373" marker-end="url(#arrow)"/>
+    <path d="M164.1 375 Q134 345 72 384" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">
+    <text x="266" y="24">3C (pyruvate)</text>
+    <text x="242" y="89">link reaction</text>
+    <text x="272" y="155">2C (acetyl-CoA)</text>
+    <text x="145" y="279">4C (oxaloacetate)</text>
+    <text x="374" y="279">6C (citrate)</text>
+    <text x="248" y="416">5C</text>
+    <text x="49" y="395">CO<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+    <text x="461" y="386">CO<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+  </g>
+</svg>
